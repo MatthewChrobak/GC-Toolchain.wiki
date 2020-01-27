@@ -24,7 +24,7 @@ $B
 #subtoken B
 $A
 ```
-This helps keeps the token grammar regular.
+This helps keep the token grammar regular.
 #
 
 Tokens are almost identical to subtokens, except they outline the grammar of a token.
@@ -58,7 +58,7 @@ c $A_OR_B*
 > Some of the accepted t1 tokens in this grammar would be c, cbbbbb, cbabababab, or caaaaa
 
 ## Stage 1: Ɛ-NFA SubToken Construction
-The final parser is built in a bottom up manner. Since subtoken automata and the rules they specify are the smallest conceptual units in the parser, so they will be constructed first.
+The final parser is built in a bottom up manner. Since subtoken automata and the rules they specify are the smallest conceptual units in the parser, they will be constructed first.
 
 Multiple passes will be done over the subtokens outlined in the grammar. On each pass, the generator will attempt to construct an Ɛ-NFA of each or-branch of the subtoken. Unlike other NFA's and DFA's, the structure of these types of automata are extremely linear. This is a huge advantage because identifying a single starting and ending state is trivial. Once each or-branch of the subtoken is constructed, they are joined together with a new start and end state via an Ɛ-transition.
 
