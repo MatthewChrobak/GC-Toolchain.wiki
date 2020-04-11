@@ -52,49 +52,29 @@ Usage: `GCT -codegen FOLDERPATH`
 
 Specifies the location of the folder containing code generation visitors.
 
-
-
-
 ## InstructionStream Output Flag
 Usage: `GCT -i FILEPATH`
 
 Outputs the contents of the instructionstream after the code generation phase to a file. 
 
-## Report Name
+## Verbose Flag
+Usage: `[-v|-verbose]`
+
+Enables the log's verbose channel allowing for more detailed log messages.
+
+## Report Flag
 Usage: `GCT [-r|-report] NAME`
 
 Generates an HTML report with information collected during the compilation process. Particular sections of the report can be enabled with subsequent flags.
 
 | Report Flag | Corresponding Section Content
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-
-
-
-## Verbose Flag
-Usage: `[-v|-verbose]`
-
-
-
-
-
-
-
-
-
-## ast
-
-## nfa
-
-## tokenstream
-
-## lrtable
-
-## lrtrace
-
-## symboltables
-
-## all
+| -all | Enables all the below flags |
+| ast | |
+| nfa | |
+| grammar | |
+| tokenstream | |
+| lrtable | |
+| lrtrace | |
+| lrstates | |
+| symboltables | |
