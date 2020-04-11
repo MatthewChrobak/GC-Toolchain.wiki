@@ -74,7 +74,7 @@ Generates an HTML report with information collected during the compilation proce
 | -tokenstream | Displays the tokens extracted from the input program |
 | -grammar | Displays the fully expanded grammar |
 | -ast | Includes the JSON representation of the AST |
-| lrstates | Displays the LR parsing states |
+| -lrstates | Displays the LR parsing states |
 | -lrtable | Displays the LR parsing table |
-| lrtrace | Displays the LR parsing trace |
-| symboltables | Displays the generated symbol tables and their contents |
+| -lrtrace | Displays the LR parsing trace |
+| -symboltables | Displays the generated symbol tables and their contents |
