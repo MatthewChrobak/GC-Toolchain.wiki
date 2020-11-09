@@ -8,6 +8,7 @@ The CFG
 ```
 A -> A a
 A -> b
+A -> a
 ```
 is equivalent to
 ```
